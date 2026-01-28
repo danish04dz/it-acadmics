@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IT Academics (P) Ltd.</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background-color: #f4f6fb;
+        }
+
+        /* Header */
+        header {
+            background-color: #1a237e;
+            color: white;
+            text-align: center;
+            padding: 25px 10px;
+        }
+
+        header h1 {
+            font-size: 30px;
+        }
+
+        header p {
+            font-size: 16px;
+            margin-top: 5px;
+        }
+
+        /* Layout */
+        .container {
+            display: flex;
+            gap: 20px;
+            padding: 20px;
+        }
+
+        /* Sidebar */
+        .sidebar {
+            width: 25%;
+            background-color: #3949ab;
+            color: white;
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        .sidebar h2 {
+            margin-bottom: 15px;
+            text-align: center;
+        }
+
+        .sidebar ul {
+            list-style: none;
+        }
+
+        .sidebar li {
+            padding: 12px;
+            margin-bottom: 10px;
+            background: rgba(255,255,255,0.15);
+            border-radius: 6px;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+
+        .sidebar li:hover {
+            background: rgba(255,255,255,0.3);
+        }
+
+        /* Content */
+        .content {
+            width: 75%;
+        }
+
+        /* Cards */
+        .card {
+            background: white;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 18px rgba(0,0,0,0.15);
+        }
+
+        .card h2 {
+            color: #1a237e;
+            margin-bottom: 10px;
+        }
+
+        .card p {
+            line-height: 1.7;
+            color: #333;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #1a237e;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 20px;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .container {
+                flex-direction: column;
+            }
+
+            .sidebar,
+            .content {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>IT Academics (P) Ltd.</h1>
+        <p>Innovative IT Solutions & Digital Services Provider</p>
+    </header>
+
+    <!-- Main Layout -->
+    <div class="container">
+
+        <!-- Sidebar -->
+        <div class="sidebar">
+            <h2>Quick Links</h2>
+            <ul>
+                <li>About Us</li>
+                <li>Services</li>
+                <li>Why Choose Us</li>
+                <li>Contact</li>
+                <li>Career</li>
+            </ul>
+        </div>
+
+        <!-- Content -->
+        <div class="content">
+
+            <div class="card">
+                <h2>About The Company</h2>
+                <p>
+                    IT Academics (P) Ltd. is a globally recognized technology solutions provider delivering innovative, 
+                    client-centric services tailored to dynamic business needs. We specialize in digital transformation 
+                    and smart IT solutions.
+                </p>
+            </div>
+
+            <div class="card">
+                <h2>Our Services</h2>
+                <p>
+                    We provide e-Governance solutions, AI & Machine Learning services, GIS systems, web & mobile 
+                    application development, security & surveillance solutions, digitization, digital marketing 
+                    and skill development programs.
+                </p>
+            </div>
+
+            <div class="card">
+                <h2>Why Choose Us</h2>
+                <p>
+                    With more than 26 years of industry experience, IT Academics focuses on innovation, quality 
+                    delivery, cost-effective solutions, productivity enhancement and long-term customer satisfaction.
+                </p>
+            </div>
+
+            <div class="card">
+                <h2>Contact Us</h2>
+                <p>
+                    Office: 3rd Floor, Dhan Nirman Complex, 15 Ashok Marg, Hazratganj, Lucknow, U.P.<br>
+                    Email: info@itacademics.co.in<br>
+                    Phone: +91 7234820007 / +91 8765828567
+                </p>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 IT Academics (P) Ltd. | All Rights Reserved</p>
+    </footer>
+
+</body>
+</html>
